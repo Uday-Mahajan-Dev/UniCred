@@ -1,267 +1,96 @@
-# 🚀 UniCred  
+# UniCred
+
 ### Universal Credential Intelligence Platform
 
-![Flutter](https://img.shields.io/badge/Flutter-App-blue?logo=flutter)
-![Firebase](https://img.shields.io/badge/Firebase-Backend-orange?logo=firebase)
-![AI Powered](https://img.shields.io/badge/AI-Powered-purple)
-![Status](https://img.shields.io/badge/Project-Prototype-green)
-![License](https://img.shields.io/badge/License-MIT-brightgreen)
+![Flutter](https://img.shields.io/badge/Flutter-App-02569B?logo=flutter)
+![Firebase](https://img.shields.io/badge/Firebase-Backend-FFCA28?logo=firebase)
+![Status](https://img.shields.io/badge/Status-Prototype-2ea44f)
 
-**UniCred** is a next-generation **digital credential ecosystem** that enables secure issuance, verification, and intelligent analysis of certificates across industries.
+UniCred is a digital credential ecosystem for secure issuance, instant verification and intelligent analysis of certificates. It connects citizens, issuing institutions, employers and administrators on one platform, turning static certificates into verifiable, career relevant assets.
 
-It connects **Citizens, Issuers, Employers, and Administrators** into a unified platform where credentials become **verifiable, intelligent, and career-driven assets**.
+**Web prototype:** [unicredukm.netlify.app](https://unicredukm.netlify.app)
+&nbsp;|&nbsp;
+**Android build:** [Download APK](https://drive.google.com/drive/folders/1jeFUFNS7Q-vV3BEiIsjXpw5HKXPS7vqR?usp=sharing)
 
----
+## Demo accounts
 
-# 🌐 Live Prototype
+The prototype ships with seeded demo data. Use these accounts to explore each role.
 
-### 🔗 Web Application  
-👉 **[Launch UniCred](https://unicredukm.netlify.app)**
+| Role | Email | Password |
+|:---|:---|:---|
+| Citizen | citizen@demo.com | 123456 |
+| Issuer | issuer@university.com | 123456 |
+| Employer | employer@company.com | 123456 |
 
-If this takes time to load try refreshing(f5) or Check your internet connection
+## Roles
 
----
+| Role | Capabilities |
+|:---|:---|
+| Citizen | Digital credential wallet, AI analysis of certificates, skill extraction, career recommendations, skill gap detection, ATS friendly resume generation, QR based sharing with employers |
+| Issuer | Register an organisation, issue digital certificates directly into citizen wallets, review verification requests, issuance analytics |
+| Employer | Search candidates by skill, verify credentials instantly by QR, view verified candidate profiles |
+| Admin | Platform monitoring, issuer management, ecosystem governance, system analytics |
 
-# 🔐 Demo Login Credentials
+## AI features
 
-Use the following credentials to explore each role in the ecosystem.
+* **Credential analysis** that reads stored certificates and extracts skills
+* **Career intelligence** with path recommendations, certification suggestions and skill gap detection
+* **Resume builder** that combines stored credentials, extracted skills and user details into an ATS friendly resume
 
-## 👤 Citizen
+## User journeys
 
-Email: citizen@demo.com  
-Password: 123456
+**Citizen:** register, receive credentials into the wallet, run AI analysis, review skills and career suggestions, generate a resume, share credentials with employers.
 
-## 🏢 Issuer
+**Issuer:** register the organisation, issue certificates, certificates land in citizen wallets, monitor issuance analytics.
 
-Email: issuer@university.com
-Password: 123456
+**Employer:** search candidates, verify credentials, review verified profiles, make hiring decisions.
 
-## 💼 Employer
+## Architecture
 
-Email: employer@company.com  
-Password: 123456
+```
+Users (Citizen, Issuer, Employer, Admin)
+        |
+Authentication (Firebase Auth)
+        |
+Credential store (Cloud Firestore)
+        |
+AI analysis engine
+        |
+Career insights and verification
+        |
+Analytics dashboards
+```
 
----
+## Technology
 
-# 📱 Android Application
+| Layer | Technology |
+|:---|:---|
+| Client | Flutter, Material design |
+| Authentication | Firebase Authentication |
+| Database | Cloud Firestore |
+| AI and ML | Python, TensorFlow, PyTorch, large language models |
+| Hosting | Netlify (web prototype) |
 
-Download the APK to test the mobile version.
+## Project structure
 
-📦 **APK Download**
+```
+lib/
+  models/       Credential data model
+  screens/
+    citizen/    Wallet, dashboard, profile, AI resume builder, QR share
+    issuer/     Dashboard, issue credential, issued records, analytics, verify requests
+    employer/   Dashboard, verify credential, profile
+  services/     Demo data
+  widgets/      Shared UI components
+```
 
-👉 **[Download APK](https://drive.google.com/drive/folders/1jeFUFNS7Q-vV3BEiIsjXpw5HKXPS7vqR?usp=sharing)**
+## Running locally
 
----
+```bash
+flutter pub get
+flutter run
+```
 
-# 🧠 AI Powered Features
+## Vision
 
-UniCred integrates AI to transform static certificates into **intelligent career assets**.
-
-### ✨ AI Capabilities
-
-- Credential analysis  
-- Skill extraction from certificates  
-- Career path recommendations  
-- Certification suggestions  
-- Skill gap detection  
-
----
-
-# 📄 AI Resume Builder (ATS Friendly)
-
-Citizens can generate **AI-powered resumes** using:
-
-- Stored certificates  
-- Skills extracted from credentials  
-- Additional details entered by the user  
-
-The system automatically generates:
-
-- ATS-friendly resume formats  
-- Structured professional profiles  
-- Skill-based resumes optimized for hiring platforms  
-
----
-
-# 👥 Platform Roles
-
-## 👤 Citizen
-
-The Citizen dashboard acts as a **digital credential wallet**.
-
-### Features
-
-- Store and manage credentials  
-- AI analysis of certificates  
-- Career recommendations  
-- Skill gap identification  
-- Generate **ATS-friendly AI resumes**  
-- Share credentials with employers instantly  
-
----
-
-## 🏢 Issuer (Organizations / Institutions)
-
-Issuers can create and manage **digital certificates**.
-
-### Features
-
-- Issue digital credentials  
-- Manage certificate records  
-- Track issued certificates  
-- Monitor credential verification activity  
-- **Analytics dashboard for issuance insights**
-
----
-
-## 💼 Employer
-
-Employers can verify and evaluate credentials before hiring.
-
-### Features
-
-- Search candidates by skills  
-- Verify certificates instantly  
-- View credential authenticity  
-- Access verified candidate profiles  
-
----
-
-## 🛠 Admin
-
-The Admin role ensures ecosystem governance.
-
-### Features
-
-- Platform monitoring  
-- Issuer management  
-- Credential ecosystem control  
-- **Analytics dashboard for system activity**
-
----
-
-# 📊 Analytics Dashboard
-
-Both **Issuers and Admins** have access to analytics to monitor activity.
-
-### Metrics Include
-
-- Total certificates issued  
-- Verification activity  
-- Credential distribution  
-- User engagement statistics  
-- Issuer performance insights  
-
----
-
-# 🔄 User Flow
-
-## Citizen Journey
-
-Register → Receive Credentials → Store in Wallet  
-↓  
-AI Credential Analysis  
-↓  
-Skill Extraction + Career Suggestions  
-↓  
-Generate ATS Resume  
-↓  
-Share Credentials with Employers  
-
----
-
-## Issuer Journey
-
-Register Organization  
-↓  
-Issue Digital Certificates  
-↓  
-Certificates stored in Citizen Wallet  
-↓  
-Monitor issuance analytics  
-
----
-
-## Employer Journey
-
-Search Candidates  
-↓  
-Verify Credentials  
-↓  
-View Verified Candidate Profiles  
-↓  
-Make Hiring Decisions  
-
----
-
-# 🏗 System Architecture
-
-Users (Citizen / Issuer / Employer / Admin)  
-↓  
-Authentication Layer  
-↓  
-Credential Database  
-↓  
-AI Analysis Engine  
-↓  
-Career Insights + Verification  
-↓  
-Analytics & Dashboards  
-
----
-
-# ⚙️ Tech Stack
-
-## Frontend
-- Flutter  
-- Material UI  
-
-## Backend
-- Firebase Authentication  
-- Cloud Firestore
-
-## AI & ML
-- Python
-- Tensorflow
-- Pytorch
-- LLMs
-
-## Hosting
-- Netlify (Web Prototype)
-
-## AI Components
-- AI Credential Analysis  
-- Skill Extraction Engine  
-- AI Resume Generator  
-- Career Recommendation System  
-
----
-
-# 📌 Key Features
-
-- Universal digital credential wallet  
-- AI-powered career intelligence  
-- ATS-friendly resume generation  
-- Real-time credential verification  
-- Multi-role ecosystem  
-- Secure certificate issuance  
-- Credential analytics dashboards  
-
----
-
-# 🌍 Vision
-
-UniCred aims to build a **global digital credential infrastructure** where organizations from **any industry** can issue verifiable credentials and individuals can transform those credentials into **career opportunities and intelligent professional profiles**.
-
----
-
-# 👨‍💻 Team
-
-**Team UniCred**
-
----
-
-# ⭐ Support The Project
-
-If you found this project useful, please **star the repository** ⭐  
-It helps the project grow and reach more developers.
+UniCred aims to become a shared credential infrastructure where organisations in any industry can issue verifiable credentials, and individuals can turn those credentials into opportunities and well documented professional profiles.
